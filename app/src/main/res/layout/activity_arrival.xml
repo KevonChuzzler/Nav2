@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="32dp" android:gravity="center"
+    android:background="@color/white">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Check-In" android:textSize="28sp" android:textStyle="bold"
+        android:textColor="@color/primary" android:layout_marginBottom="24dp"/>
+
+    <TextView android:id="@+id/tvArrivalStatus" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="Step 1: GPS\nStep 2: QR"
+        android:textSize="16sp" android:layout_marginBottom="32dp" android:textAlignment="center"/>
+
+    <Button android:id="@+id/btnGpsCheck" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="1️⃣  Confirm GPS Location"
+        android:backgroundTint="@color/primary" android:layout_marginBottom="12dp"/>
+    <Button android:id="@+id/btnQrScan" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="2️⃣  Scan QR Code"
+        android:backgroundTint="@color/accent" android:textColor="@color/black"
+        android:layout_marginBottom="24dp"/>
+    <Button android:id="@+id/btnConfirmArrival" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="✅  Confirm Check-In"
+        android:backgroundTint="@color/green_free"/>
+</LinearLayout>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="16dp" android:background="@color/white">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="My Garage" android:textSize="24sp" android:textStyle="bold"
+        android:textColor="@color/primary" android:layout_marginBottom="8dp"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Long-press a vehicle to remove it" android:textSize="12sp"
+        android:textColor="#888888" android:layout_marginBottom="8dp"/>
+
+    <ListView android:id="@+id/lvCars" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1" android:layout_marginBottom="12dp"/>
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Add New Vehicle" android:textStyle="bold" android:layout_marginBottom="8dp"/>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <EditText android:id="@+id/etMake" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:hint="Make" android:minHeight="48dp" android:layout_marginEnd="4dp"/>
+        <EditText android:id="@+id/etModel" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:hint="Model" android:minHeight="48dp" android:layout_marginEnd="4dp"/>
+        <EditText android:id="@+id/etYear" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:hint="Year" android:inputType="number" android:minHeight="48dp"/>
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginTop="4dp">
+        <EditText android:id="@+id/etColor" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:hint="Colour" android:minHeight="48dp" android:layout_marginEnd="4dp"/>
+        <EditText android:id="@+id/etPlate" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:hint="Plate" android:minHeight="48dp"/>
+    </LinearLayout>
+
+    <Spinner android:id="@+id/spnType" android:layout_width="match_parent" android:layout_height="48dp"
+        android:entries="@array/vehicle_types" android:layout_marginTop="4dp"/>
+
+    <RadioGroup android:id="@+id/rgVehicleClass" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="8dp">
+        <RadioButton android:id="@+id/rbSedanHatch" android:layout_width="0dp"
+            android:layout_weight="1" android:layout_height="wrap_content" android:text="Sedan/Hatch" android:checked="true"/>
+        <RadioButton android:id="@+id/rbLDV" android:layout_width="0dp"
+            android:layout_weight="1" android:layout_height="wrap_content" android:text="LDV"/>
+        <RadioButton android:id="@+id/rbMotorbike" android:layout_width="0dp"
+            android:layout_weight="1" android:layout_height="wrap_content" android:text="Motorbike"/>
+    </RadioGroup>
+
+    <ImageView android:id="@+id/imgCarPhoto" android:layout_width="match_parent" android:layout_height="100dp"
+        android:src="@android:drawable/ic_menu_camera" android:scaleType="centerCrop"
+        android:background="#E0E0E0" android:layout_marginTop="8dp"/>
+    <Button android:id="@+id/btnPickCarPhoto" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Add Vehicle Photo" android:backgroundTint="@color/background" android:textColor="@color/primary"
+        android:layout_marginTop="4dp"/>
+
+    <Button android:id="@+id/btnAddCar" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Save Vehicle" android:backgroundTint="@color/accent" android:textColor="@color/black"
+        android:layout_marginTop="8dp"/>
+</LinearLayout>

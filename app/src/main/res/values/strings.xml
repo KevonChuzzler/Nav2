@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">NaviPark</string>
+    <!-- IMPORTANT: Replace this with your actual Web Client ID from Firebase Console
+         Firebase Console > Authentication > Sign-in method > Google > Web client ID -->
+    <string name="default_web_client_id">YOUR_WEB_CLIENT_ID_HERE</string>
+
+    <string name="welcome_message">NaviPark\nSmart Parking, Simplified</string>
+    <string name="login">Sign In</string>
+    <string name="register">Create Account</string>
+
+    <string-array name="vehicle_types">
+        <item>ICE</item>
+        <item>EV</item>
+    </string-array>
+
+    <string-array name="duration_options">
+        <item>30 minutes</item>
+        <item>1 hour</item>
+        <item>1.5 hours</item>
+        <item>2 hours</item>
+        <item>2.5 hours</item>
+        <item>3 hours</item>
+    </string-array>
+
+    <string-array name="valet_locations">
+        <item>The Capital Inn</item>
+        <item>Protea Hotel</item>
+    </string-array>
+</resources>

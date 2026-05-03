@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/white">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Choose a Location" android:textSize="22sp" android:textStyle="bold"
+        android:textColor="@color/primary" android:padding="16dp"/>
+
+    <!-- Map placeholder -->
+    <FrameLayout android:layout_width="match_parent" android:layout_height="200dp"
+        android:background="#DDECF8" android:layout_marginHorizontal="16dp"
+        android:layout_marginBottom="12dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="🗺 Mbombela — 7 Secure-X locations" android:layout_gravity="center"
+            android:textStyle="italic" android:textColor="#555555"/>
+    </FrameLayout>
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Nearby Locations" android:textSize="16sp" android:textStyle="bold"
+        android:paddingHorizontal="16dp" android:paddingBottom="6dp"/>
+
+    <ListView android:id="@+id/lvLocations" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1" android:dividerHeight="1dp"/>
+</LinearLayout>

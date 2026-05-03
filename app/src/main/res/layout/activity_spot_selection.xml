@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="16dp" android:background="@color/white">
+
+    <TextView android:id="@+id/tvLocationName" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:text="Select a Bay"
+        android:textSize="22sp" android:textStyle="bold" android:textColor="@color/primary"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- Legend -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginBottom="12dp">
+        <View android:layout_width="18dp" android:layout_height="18dp" android:background="@color/green_free" android:layout_marginEnd="4dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Free" android:layout_marginEnd="12dp"/>
+        <View android:layout_width="18dp" android:layout_height="18dp" android:background="#FF9800" android:layout_marginEnd="4dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="½ (moto)" android:layout_marginEnd="12dp"/>
+        <View android:layout_width="18dp" android:layout_height="18dp" android:background="@color/red_taken" android:layout_marginEnd="4dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Full" android:layout_marginEnd="12dp"/>
+        <View android:layout_width="18dp" android:layout_height="18dp" android:background="@color/primary_dark" android:layout_marginEnd="4dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Selected"/>
+    </LinearLayout>
+
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="ENTRANCE ▼" android:textAlignment="center" android:textStyle="bold"
+        android:background="#EEEEEE" android:padding="8dp" android:layout_marginBottom="12dp"/>
+
+    <GridLayout android:id="@+id/gridSpots" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1"
+        android:columnCount="5" android:layout_marginBottom="12dp"/>
+
+    <TextView android:id="@+id/tvSelectedSpot" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="No bay selected"
+        android:textSize="16sp" android:textAlignment="center"
+        android:textStyle="italic" android:layout_marginBottom="12dp"/>
+
+    <Button android:id="@+id/btnProceedBooking" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="Proceed to Booking"
+        android:backgroundTint="@color/accent" android:textColor="@color/black"/>
+</LinearLayout>
